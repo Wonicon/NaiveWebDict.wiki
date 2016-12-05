@@ -1,0 +1,1 @@
+[Create a normal user to access MySQL](http://stackoverflow.com/a/36190905/5164297)
