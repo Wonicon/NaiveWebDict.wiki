@@ -40,4 +40,9 @@ user_like内含结构为
 ```
 
 补充资料
+
+```sql
+grant all privileges on naive2.* to 'root'@'%'; //这个是设置远程可以使用root以不用密码的形式访问naive2库中的所有表
+flush priviledges;                               //使得上面的改变生效
+```
 [Create a normal user to access MySQL](http://stackoverflow.com/a/36190905/5164297)
