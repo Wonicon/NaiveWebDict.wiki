@@ -2,7 +2,7 @@
 
 以 Intellij Idea 为例，将项目代码放在 'src' 目录下，结构如下图所示：
 
-[img](https://ooo.0o0.ooo/2016/12/11/584d0bf674010.png)
+![img](https://ooo.0o0.ooo/2016/12/11/584d0bf674010.png)
 
 在 MySQL 中准备一个不需 ROOT 权限即可登录的用户，保证没有名为 DICT 的数据库。
 
